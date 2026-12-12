@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Log in | OFSD</title>
+<script>
+(function(){var l=localStorage.getItem("ofsd-lang")||"en",r=l==="ar";document.documentElement.lang=l;document.documentElement.dir=r?"rtl":"ltr";document.write('<link id="bs" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/'+(r?"bootstrap.rtl.min.css":"bootstrap.min.css")+'">');})();
+</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-white border-bottom">
+<div class="container">
+<a class="navbar-brand fw-bold" href="../../index.html">OFSD</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="nav">
+<ul class="navbar-nav me-auto">
+<li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"><span lang="en">Pages</span><span lang="ar">الصفحات</span></a>
+<ul class="dropdown-menu"><li><h6 class="dropdown-header"><span lang="en">Module 1 · Public</span><span lang="ar">الوحدة 1 · الزوار</span></h6></li><li><a class="dropdown-item" href="../../pages/public/search.html"><span lang="en">Search faculty</span><span lang="ar">بحث عن أعضاء الهيئة</span></a></li><li><a class="dropdown-item" href="../../pages/public/profile.html"><span lang="en">Faculty profile</span><span lang="ar">ملف عضو الهيئة</span></a></li><li><h6 class="dropdown-header"><span lang="en">Module 2 · Account</span><span lang="ar">الوحدة 2 · الحساب</span></h6></li><li><a class="dropdown-item" href="../../pages/auth/login.html"><span lang="en">Log in</span><span lang="ar">تسجيل الدخول</span></a></li><li><a class="dropdown-item" href="../../pages/auth/forgot-password.html"><span lang="en">Forgot password</span><span lang="ar">نسيت كلمة المرور</span></a></li><li><a class="dropdown-item" href="../../pages/auth/reset-password.html"><span lang="en">Reset password</span><span lang="ar">إعادة تعيين كلمة المرور</span></a></li><li><h6 class="dropdown-header"><span lang="en">Module 3 · Faculty</span><span lang="ar">الوحدة 3 · عضو الهيئة</span></h6></li><li><a class="dropdown-item" href="../../pages/faculty/profile-editor.html"><span lang="en">Edit profile</span><span lang="ar">تعديل الملف الشخصي</span></a></li><li><a class="dropdown-item" href="../../pages/faculty/notifications.html"><span lang="en">Notifications</span><span lang="ar">الإشعارات</span></a></li><li><h6 class="dropdown-header"><span lang="en">Module 3 & 4 · University Admin</span><span lang="ar">الوحدة 3 و4 · مدير الجامعة</span></h6></li><li><a class="dropdown-item" href="../../pages/university-admin/review.html"><span lang="en">Review changes</span><span lang="ar">مراجعة التعديلات</span></a></li><li><a class="dropdown-item" href="../../pages/university-admin/manage.html"><span lang="en">Colleges & departments</span><span lang="ar">الكليات والأقسام</span></a></li><li><a class="dropdown-item" href="../../pages/university-admin/staff.html"><span lang="en">Staff & CSV import</span><span lang="ar">الأعضاء واستيراد CSV</span></a></li><li><h6 class="dropdown-header"><span lang="en">Module 5 · System Admin</span><span lang="ar">الوحدة 5 · مدير النظام</span></h6></li><li><a class="dropdown-item" href="../../pages/system-admin/universities.html"><span lang="en">Universities</span><span lang="ar">الجامعات</span></a></li><li><a class="dropdown-item" href="../../pages/system-admin/admin-account.html"><span lang="en">University admin accounts</span><span lang="ar">حسابات مدير الجامعة</span></a></li><li><a class="dropdown-item" href="../../pages/system-admin/statistics.html"><span lang="en">Usage statistics</span><span lang="ar">إحصائيات الاستخدام</span></a></li></ul></li>
+</ul>
+<div class="d-flex gap-2">
+<a class="btn btn-outline-primary btn-sm" href="../../pages/auth/login.html"><span lang="en">Log in</span><span lang="ar">تسجيل الدخول</span></a>
+<button class="btn btn-primary btn-sm" id="langToggle" type="button">عربي</button>
+</div></div></div></nav>
+<main class="container py-4">
+<div class="row justify-content-center"><div class="col-md-7 col-lg-5"><div class="card card-body shadow-sm mb-4"><h1 class="h4 mb-3"><span lang="en">Log in</span><span lang="ar">تسجيل الدخول</span></h1><div class="alert alert-danger d-none" id="loginErr" role="alert"><span lang="en">Invalid email or password.</span><span lang="ar">البريد الإلكتروني أو كلمة المرور غير صحيحة.</span></div><form id="loginForm" novalidate><div class="mb-3"><label class="form-label" for="email"><span lang="en">Email</span><span lang="ar">البريد الإلكتروني</span></label><input id="email" name="email" type="email" class="form-control" required></div><div class="mb-3"><label class="form-label" for="password"><span lang="en">Password</span><span lang="ar">كلمة المرور</span></label><input id="password" name="password" type="password" class="form-control" required></div><button class="btn btn-primary w-100 mb-3" type="submit"><span lang="en">Log in</span><span lang="ar">دخول</span></button></form><div class="text-center small"><a href="../../pages/auth/forgot-password.html"><span lang="en">Forgot password?</span><span lang="ar">نسيت كلمة المرور؟</span></a></div></div></div></div>
+</main>
+<footer class="container py-3 small text-secondary border-top">OFSD · <span lang="en">Online Faculty Staff Directory</span><span lang="ar">دليل أعضاء هيئة التدريس الإلكتروني</span></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../../assets/js/app.js"></script>
+</body>
+</html>

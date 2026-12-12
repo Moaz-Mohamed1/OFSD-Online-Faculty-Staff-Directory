@@ -1,0 +1,13 @@
+
+:root{--ofsd:#0f5b78}
+body{font-family:"Noto Sans Arabic",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:#f5f7fa}
+.btn-primary{--bs-btn-bg:var(--ofsd);--bs-btn-border-color:var(--ofsd);--bs-btn-hover-bg:#0a4357;--bs-btn-hover-border-color:#0a4357;--bs-btn-active-bg:#0a4357;--bs-btn-active-border-color:#0a4357}
+.btn-outline-primary{--bs-btn-color:var(--ofsd);--bs-btn-border-color:var(--ofsd);--bs-btn-hover-bg:var(--ofsd);--bs-btn-hover-border-color:var(--ofsd)}
+.navbar-brand{color:var(--ofsd)!important;letter-spacing:.5px}
+.nav-tabs .nav-link.active{color:var(--ofsd);font-weight:600}
+html[lang="ar"] span[lang="en"],html[lang="en"] span[lang="ar"]{display:none}
+.avatar{width:80px;height:80px;border-radius:50%;background:var(--ofsd);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.6rem;font-weight:700}
+.table-responsive{border-radius:.5rem;overflow-x:auto}
+.result-item:hover{background:#eef6f9}
+@media (max-width:575.98px){.card-body{padding:1rem}h1.h3{font-size:1.35rem}}
+@media (min-width:1400px){main.container{max-width:1280px}}
